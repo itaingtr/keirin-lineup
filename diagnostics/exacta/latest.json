@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T08:00:01.858550+00:00",
+  "checked_at": "2026-11-29T16:45:14.750196+00:00",
   "results": [
     {
       "source_url": "https://my.keirin.kdreams.jp/keiokaku/racedetail/2720261017010001/",
@@ -133025,7 +133025,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:02.342611+00:00",
+        "observed_at": "2026-11-29T16:45:15.255014+00:00",
         "source_url": "https://keirin.kdreams.jp/hiratsuka/racedetail/3520261127030005/?pageType=odds",
         "rider_numbers": [
           1,
@@ -133147,7 +133147,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:04.719288+00:00",
+        "observed_at": "2026-11-29T16:45:17.602011+00:00",
         "source_url": "https://keirin.kdreams.jp/hiratsuka/racedetail/3520261127030006/?pageType=odds",
         "rider_numbers": [
           1,
@@ -133320,7 +133320,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:07.037235+00:00",
+        "observed_at": "2026-11-29T16:45:19.976506+00:00",
         "source_url": "https://keirin.kdreams.jp/hiratsuka/racedetail/3520261127030007/?pageType=odds",
         "rider_numbers": [
           1,
@@ -133493,7 +133493,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:09.526230+00:00",
+        "observed_at": "2026-11-29T16:45:22.559772+00:00",
         "source_url": "https://keirin.kdreams.jp/hiratsuka/racedetail/3520261127030008/?pageType=odds",
         "rider_numbers": [
           1,
@@ -133727,7 +133727,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:11.913242+00:00",
+        "observed_at": "2026-11-29T16:45:25.052316+00:00",
         "source_url": "https://keirin.kdreams.jp/hiratsuka/racedetail/3520261127030009/?pageType=odds",
         "rider_numbers": [
           1,
@@ -133961,7 +133961,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:14.277623+00:00",
+        "observed_at": "2026-11-29T16:45:27.436518+00:00",
         "source_url": "https://keirin.kdreams.jp/hiratsuka/racedetail/3520261127030010/?pageType=odds",
         "rider_numbers": [
           1,
@@ -134195,7 +134195,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:16.633446+00:00",
+        "observed_at": "2026-11-29T16:45:29.914254+00:00",
         "source_url": "https://keirin.kdreams.jp/hiratsuka/racedetail/3520261127030012/?pageType=odds",
         "rider_numbers": [
           1,
@@ -134429,7 +134429,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:19.061653+00:00",
+        "observed_at": "2026-11-29T16:45:32.307699+00:00",
         "source_url": "https://keirin.kdreams.jp/nara/racedetail/5320261129010006/?pageType=odds",
         "rider_numbers": [
           1,
@@ -134444,32 +134444,32 @@
           {
             "first": 2,
             "second": 1,
-            "value": 8.3
+            "value": 5.8
           },
           {
             "first": 3,
             "second": 1,
-            "value": 49.2
+            "value": 87.7
           },
           {
             "first": 4,
             "second": 1,
-            "value": 58.1
+            "value": 56.5
           },
           {
             "first": 5,
             "second": 1,
-            "value": 106.6
+            "value": 112.2
           },
           {
             "first": 6,
             "second": 1,
-            "value": 80.0
+            "value": 51.7
           },
           {
             "first": 7,
             "second": 1,
-            "value": 17.7
+            "value": 19.7
           },
           {
             "first": 1,
@@ -134479,177 +134479,177 @@
           {
             "first": 3,
             "second": 2,
-            "value": 31.2
+            "value": 44.5
           },
           {
             "first": 4,
             "second": 2,
-            "value": 98.4
+            "value": 114.0
           },
           {
             "first": 5,
             "second": 2,
-            "value": 19.6
+            "value": 29.0
           },
           {
             "first": 6,
             "second": 2,
-            "value": 142.2
+            "value": 168.3
           },
           {
             "first": 7,
             "second": 2,
-            "value": 14.3
+            "value": 13.4
           },
           {
             "first": 1,
             "second": 3,
-            "value": 45.7
-          },
-          {
-            "first": 2,
-            "second": 3,
-            "value": 17.0
-          },
-          {
-            "first": 4,
-            "second": 3,
-            "value": 128.0
-          },
-          {
-            "first": 5,
-            "second": 3,
-            "value": 91.4
-          },
-          {
-            "first": 6,
-            "second": 3,
-            "value": 106.6
-          },
-          {
-            "first": 7,
-            "second": 3,
-            "value": 9.9
-          },
-          {
-            "first": 1,
-            "second": 4,
-            "value": 18.8
-          },
-          {
-            "first": 2,
-            "second": 4,
-            "value": 51.2
-          },
-          {
-            "first": 3,
-            "second": 4,
             "value": 55.6
           },
           {
+            "first": 2,
+            "second": 3,
+            "value": 16.8
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 237.3
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 209.8
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 438.7
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 11.6
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 12.5
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 22.2
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 212.9
+          },
+          {
             "first": 5,
             "second": 4,
-            "value": 160.0
+            "value": 263.2
           },
           {
             "first": 6,
             "second": 4,
-            "value": 142.2
+            "value": 209.8
           },
           {
             "first": 7,
             "second": 4,
-            "value": 85.3
+            "value": 90.4
           },
           {
             "first": 1,
             "second": 5,
-            "value": 36.5
+            "value": 51.7
           },
           {
             "first": 2,
             "second": 5,
-            "value": 9.2
+            "value": 7.2
           },
           {
             "first": 3,
             "second": 5,
-            "value": 80.0
+            "value": 174.4
           },
           {
             "first": 4,
             "second": 5,
-            "value": 320.0
+            "value": 425.8
           },
           {
             "first": 6,
             "second": 5,
-            "value": 98.4
+            "value": 301.6
           },
           {
             "first": 7,
             "second": 5,
-            "value": 49.2
+            "value": 93.4
           },
           {
             "first": 1,
             "second": 6,
-            "value": 32.0
+            "value": 30.4
           },
           {
             "first": 2,
             "second": 6,
-            "value": 53.3
+            "value": 74.6
           },
           {
             "first": 3,
             "second": 6,
-            "value": 58.1
+            "value": 258.5
           },
           {
             "first": 4,
             "second": 6,
-            "value": 320.0
+            "value": 249.6
           },
           {
             "first": 5,
             "second": 6,
-            "value": 106.6
+            "value": 314.7
           },
           {
             "first": 7,
             "second": 6,
-            "value": 85.3
+            "value": 183.2
           },
           {
             "first": 1,
             "second": 7,
-            "value": 19.1
+            "value": 24.5
           },
           {
             "first": 2,
             "second": 7,
-            "value": 10.6
+            "value": 6.3
           },
           {
             "first": 3,
             "second": 7,
-            "value": 16.4
+            "value": 26.5
           },
           {
             "first": 4,
             "second": 7,
-            "value": 91.4
+            "value": 155.6
           },
           {
             "first": 5,
             "second": 7,
-            "value": 80.0
+            "value": 144.7
           },
           {
             "first": 6,
             "second": 7,
-            "value": 106.6
+            "value": 258.5
           }
         ],
         "source_title": "奈良競輪 レース詳細 | チャリロト杯 6R Ｓ級予選 | 2026年11月29日【楽天Kドリームス】"
@@ -134663,7 +134663,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:21.400562+00:00",
+        "observed_at": "2026-11-29T16:45:35.659096+00:00",
         "source_url": "https://keirin.kdreams.jp/nara/racedetail/5320261129010007/?pageType=odds",
         "rider_numbers": [
           1,
@@ -134678,212 +134678,212 @@
           {
             "first": 2,
             "second": 1,
-            "value": 51.8
+            "value": 80.0
           },
           {
             "first": 3,
             "second": 1,
-            "value": 17.8
+            "value": 11.3
           },
           {
             "first": 4,
             "second": 1,
+            "value": 128.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 325.0
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 537.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 2.7
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 76.4
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 79.5
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 69.6
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 371.4
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 487.5
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 13.0
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 11.7
+          },
+          {
+            "first": 2,
+            "second": 3,
             "value": 85.2
           },
           {
-            "first": 5,
-            "second": 1,
-            "value": 198.8
-          },
-          {
-            "first": 6,
-            "second": 1,
-            "value": 397.7
-          },
-          {
-            "first": 7,
-            "second": 1,
-            "value": 3.0
-          },
-          {
-            "first": 1,
-            "second": 2,
-            "value": 62.8
-          },
-          {
-            "first": 3,
-            "second": 2,
-            "value": 56.8
-          },
-          {
-            "first": 4,
-            "second": 2,
-            "value": 39.7
-          },
-          {
-            "first": 5,
-            "second": 2,
-            "value": 51.8
-          },
-          {
-            "first": 6,
-            "second": 2,
-            "value": 397.7
-          },
-          {
-            "first": 7,
-            "second": 2,
-            "value": 9.7
-          },
-          {
-            "first": 1,
-            "second": 3,
-            "value": 14.5
-          },
-          {
-            "first": 2,
-            "second": 3,
-            "value": 62.8
-          },
-          {
             "first": 4,
             "second": 3,
-            "value": 132.5
+            "value": 187.9
           },
           {
             "first": 5,
             "second": 3,
-            "value": 66.2
+            "value": 205.2
           },
           {
             "first": 6,
             "second": 3,
-            "value": 238.6
+            "value": 421.6
           },
           {
             "first": 7,
             "second": 3,
-            "value": 11.2
+            "value": 7.1
           },
           {
             "first": 1,
             "second": 4,
-            "value": 85.2
+            "value": 100.0
           },
           {
             "first": 2,
             "second": 4,
-            "value": 27.7
+            "value": 39.2
           },
           {
             "first": 3,
             "second": 4,
-            "value": 91.7
+            "value": 109.8
           },
           {
             "first": 5,
             "second": 4,
-            "value": 238.6
+            "value": 487.5
           },
           {
             "first": 6,
             "second": 4,
-            "value": 119.3
+            "value": 339.1
           },
           {
             "first": 7,
             "second": 4,
-            "value": 16.3
+            "value": 32.3
           },
           {
             "first": 1,
             "second": 5,
-            "value": 70.1
+            "value": 151.4
           },
           {
             "first": 2,
+            "second": 5,
+            "value": 325.0
+          },
+          {
+            "first": 3,
             "second": 5,
             "value": 85.2
           },
           {
-            "first": 3,
-            "second": 5,
-            "value": 62.8
-          },
-          {
             "first": 4,
             "second": 5,
-            "value": 596.6
+            "value": 472.7
           },
           {
             "first": 6,
             "second": 5,
-            "value": 397.7
+            "value": 780.0
           },
           {
             "first": 7,
             "second": 5,
-            "value": 54.2
+            "value": 141.8
           },
           {
             "first": 1,
             "second": 6,
-            "value": 132.5
+            "value": 339.1
           },
           {
             "first": 2,
             "second": 6,
-            "value": 108.4
+            "value": 318.3
           },
           {
             "first": 3,
             "second": 6,
-            "value": 108.4
+            "value": 305.9
           },
           {
             "first": 4,
             "second": 6,
-            "value": 108.4
+            "value": 222.8
           },
           {
             "first": 5,
             "second": 6,
-            "value": 596.6
+            "value": 975.0
           },
           {
             "first": 7,
             "second": 6,
-            "value": 99.4
+            "value": 268.9
           },
           {
             "first": 1,
             "second": 7,
-            "value": 5.8
+            "value": 4.4
           },
           {
             "first": 2,
             "second": 7,
-            "value": 39.7
+            "value": 28.0
           },
           {
             "first": 3,
             "second": 7,
-            "value": 17.8
+            "value": 13.4
           },
           {
             "first": 4,
             "second": 7,
-            "value": 56.8
+            "value": 114.7
           },
           {
             "first": 5,
             "second": 7,
-            "value": 85.2
+            "value": 325.0
           },
           {
             "first": 6,
             "second": 7,
-            "value": 298.3
+            "value": 600.0
           }
         ],
         "source_title": "奈良競輪 レース詳細 | チャリロト杯 7R Ｓ級予選 | 2026年11月29日【楽天Kドリームス】"
@@ -134897,7 +134897,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:23.770630+00:00",
+        "observed_at": "2026-11-29T16:45:38.274016+00:00",
         "source_url": "https://keirin.kdreams.jp/nara/racedetail/5320261129010008/?pageType=odds",
         "rider_numbers": [
           1,
@@ -134912,212 +134912,212 @@
           {
             "first": 2,
             "second": 1,
-            "value": 27.0
+            "value": 31.7
           },
           {
             "first": 3,
             "second": 1,
-            "value": 93.4
+            "value": 248.0
           },
           {
             "first": 4,
             "second": 1,
-            "value": 52.8
+            "value": 64.9
           },
           {
             "first": 5,
             "second": 1,
-            "value": 151.8
+            "value": 144.8
           },
           {
             "first": 6,
             "second": 1,
-            "value": 110.4
+            "value": 181.9
           },
           {
             "first": 7,
             "second": 1,
-            "value": 7.4
+            "value": 5.4
           },
           {
             "first": 1,
             "second": 2,
-            "value": 35.7
+            "value": 60.1
           },
           {
             "first": 3,
             "second": 2,
-            "value": 86.7
+            "value": 124.9
           },
           {
             "first": 4,
             "second": 2,
-            "value": 8.2
+            "value": 11.1
           },
           {
             "first": 5,
             "second": 2,
-            "value": 37.9
+            "value": 95.1
           },
           {
             "first": 6,
             "second": 2,
-            "value": 151.8
+            "value": 150.1
           },
           {
             "first": 7,
             "second": 2,
-            "value": 11.2
+            "value": 8.6
           },
           {
             "first": 1,
             "second": 3,
-            "value": 243.0
+            "value": 264.0
           },
           {
             "first": 2,
             "second": 3,
-            "value": 57.8
+            "value": 31.9
           },
           {
             "first": 4,
             "second": 3,
-            "value": 60.7
+            "value": 146.1
           },
           {
             "first": 5,
             "second": 3,
-            "value": 50.6
+            "value": 168.7
           },
           {
             "first": 6,
             "second": 3,
-            "value": 67.5
+            "value": 107.7
           },
           {
             "first": 7,
             "second": 3,
-            "value": 50.6
+            "value": 54.9
           },
           {
             "first": 1,
             "second": 4,
-            "value": 60.7
+            "value": 76.8
           },
           {
             "first": 2,
             "second": 4,
-            "value": 6.2
+            "value": 5.4
           },
           {
             "first": 3,
             "second": 4,
-            "value": 63.9
+            "value": 199.6
           },
           {
             "first": 5,
             "second": 4,
-            "value": 60.7
+            "value": 144.8
           },
           {
             "first": 6,
             "second": 4,
-            "value": 93.4
+            "value": 209.8
           },
           {
             "first": 7,
             "second": 4,
-            "value": 16.6
+            "value": 16.0
           },
           {
             "first": 1,
             "second": 5,
-            "value": 71.4
+            "value": 144.8
           },
           {
             "first": 2,
             "second": 5,
-            "value": 39.1
+            "value": 45.8
           },
           {
             "first": 3,
             "second": 5,
-            "value": 86.7
+            "value": 240.7
           },
           {
             "first": 4,
             "second": 5,
-            "value": 63.9
+            "value": 124.9
           },
           {
             "first": 6,
             "second": 5,
-            "value": 173.5
+            "value": 282.2
           },
           {
             "first": 7,
             "second": 5,
-            "value": 8.7
+            "value": 5.0
           },
           {
             "first": 1,
             "second": 6,
-            "value": 93.4
+            "value": 197.2
           },
           {
             "first": 2,
             "second": 6,
-            "value": 75.9
+            "value": 117.7
           },
           {
             "first": 3,
             "second": 6,
-            "value": 75.9
+            "value": 146.1
           },
           {
             "first": 4,
             "second": 6,
-            "value": 121.5
+            "value": 192.6
           },
           {
             "first": 5,
             "second": 6,
-            "value": 121.5
+            "value": 268.3
           },
           {
             "first": 7,
             "second": 6,
-            "value": 121.5
+            "value": 98.6
           },
           {
             "first": 1,
             "second": 7,
-            "value": 15.0
+            "value": 26.1
           },
           {
             "first": 2,
             "second": 7,
-            "value": 18.1
+            "value": 10.2
           },
           {
             "first": 3,
             "second": 7,
-            "value": 93.4
+            "value": 135.2
           },
           {
             "first": 4,
             "second": 7,
-            "value": 26.4
+            "value": 30.6
           },
           {
             "first": 5,
             "second": 7,
-            "value": 31.1
+            "value": 37.5
           },
           {
             "first": 6,
             "second": 7,
-            "value": 86.7
+            "value": 126.9
           }
         ],
         "source_title": "奈良競輪 レース詳細 | チャリロト杯 8R Ｓ級予選 | 2026年11月29日【楽天Kドリームス】"
@@ -135131,7 +135131,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:26.154901+00:00",
+        "observed_at": "2026-11-29T16:45:40.685500+00:00",
         "source_url": "https://keirin.kdreams.jp/nara/racedetail/5320261129010009/?pageType=odds",
         "rider_numbers": [
           1,
@@ -135146,212 +135146,212 @@
           {
             "first": 2,
             "second": 1,
-            "value": 32.8
+            "value": 68.3
           },
           {
             "first": 3,
             "second": 1,
-            "value": 18.9
-          },
-          {
-            "first": 4,
-            "second": 1,
-            "value": 32.8
-          },
-          {
-            "first": 5,
-            "second": 1,
-            "value": 93.1
-          },
-          {
-            "first": 6,
-            "second": 1,
-            "value": 186.3
-          },
-          {
-            "first": 7,
-            "second": 1,
-            "value": 26.0
-          },
-          {
-            "first": 1,
-            "second": 2,
-            "value": 37.2
-          },
-          {
-            "first": 3,
-            "second": 2,
-            "value": 39.9
-          },
-          {
-            "first": 4,
-            "second": 2,
-            "value": 44.7
-          },
-          {
-            "first": 5,
-            "second": 2,
-            "value": 58.8
-          },
-          {
-            "first": 6,
-            "second": 2,
-            "value": 41.4
-          },
-          {
-            "first": 7,
-            "second": 2,
-            "value": 86.0
-          },
-          {
-            "first": 1,
-            "second": 3,
-            "value": 17.2
-          },
-          {
-            "first": 2,
-            "second": 3,
-            "value": 19.9
-          },
-          {
-            "first": 4,
-            "second": 3,
-            "value": 5.5
-          },
-          {
-            "first": 5,
-            "second": 3,
-            "value": 28.6
-          },
-          {
-            "first": 6,
-            "second": 3,
-            "value": 124.2
-          },
-          {
-            "first": 7,
-            "second": 3,
-            "value": 65.7
-          },
-          {
-            "first": 1,
-            "second": 4,
             "value": 25.4
           },
           {
+            "first": 4,
+            "second": 1,
+            "value": 38.1
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 258.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 426.8
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 62.4
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 74.1
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 42.6
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 40.6
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 336.0
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 142.2
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 267.7
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 32.2
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 23.6
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 2.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 67.5
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 336.0
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 136.1
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 39.7
+          },
+          {
             "first": 2,
             "second": 4,
-            "value": 27.9
+            "value": 26.1
           },
           {
             "first": 3,
             "second": 4,
-            "value": 5.4
+            "value": 2.6
           },
           {
             "first": 5,
             "second": 4,
-            "value": 50.8
+            "value": 50.4
           },
           {
             "first": 6,
             "second": 4,
-            "value": 223.6
+            "value": 464.5
           },
           {
             "first": 7,
             "second": 4,
-            "value": 50.8
+            "value": 146.2
           },
           {
             "first": 1,
             "second": 5,
-            "value": 48.6
+            "value": 113.6
           },
           {
             "first": 2,
             "second": 5,
-            "value": 69.8
+            "value": 119.6
           },
           {
             "first": 3,
             "second": 5,
-            "value": 22.3
+            "value": 36.9
           },
           {
             "first": 4,
             "second": 5,
-            "value": 30.2
+            "value": 11.3
           },
           {
             "first": 6,
             "second": 5,
-            "value": 223.6
+            "value": 831.3
           },
           {
             "first": 7,
             "second": 5,
-            "value": 159.7
+            "value": 405.0
           },
           {
             "first": 1,
             "second": 6,
-            "value": 159.7
+            "value": 329.0
           },
           {
             "first": 2,
             "second": 6,
-            "value": 22.8
+            "value": 71.7
           },
           {
             "first": 3,
             "second": 6,
-            "value": 58.8
+            "value": 161.1
           },
           {
             "first": 4,
             "second": 6,
-            "value": 186.3
+            "value": 351.0
           },
           {
             "first": 5,
             "second": 6,
-            "value": 279.5
+            "value": 831.3
           },
           {
             "first": 7,
             "second": 6,
-            "value": 279.5
+            "value": 564.1
           },
           {
             "first": 1,
             "second": 7,
-            "value": 9.8
+            "value": 27.6
           },
           {
             "first": 2,
             "second": 7,
-            "value": 44.7
+            "value": 118.7
           },
           {
             "first": 3,
             "second": 7,
-            "value": 44.7
+            "value": 60.5
           },
           {
             "first": 4,
             "second": 7,
-            "value": 39.9
+            "value": 63.4
           },
           {
             "first": 5,
             "second": 7,
-            "value": 101.6
+            "value": 394.8
           },
           {
             "first": 6,
             "second": 7,
-            "value": 223.6
+            "value": 493.5
           }
         ],
         "source_title": "奈良競輪 レース詳細 | チャリロト杯 9R Ｓ級予選 | 2026年11月29日【楽天Kドリームス】"
@@ -135365,7 +135365,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:28.523616+00:00",
+        "observed_at": "2026-11-29T16:45:43.218200+00:00",
         "source_url": "https://keirin.kdreams.jp/nara/racedetail/5320261129010010/?pageType=odds",
         "rider_numbers": [
           1,
@@ -135380,77 +135380,77 @@
           {
             "first": 2,
             "second": 1,
-            "value": 68.0
+            "value": 82.2
           },
           {
             "first": 3,
             "second": 1,
-            "value": 60.3
+            "value": 71.3
           },
           {
             "first": 4,
             "second": 1,
-            "value": 117.2
+            "value": 143.3
           },
           {
             "first": 5,
             "second": 1,
-            "value": 26.3
+            "value": 32.0
           },
           {
             "first": 6,
             "second": 1,
-            "value": 703.5
+            "value": 1079.0
           },
           {
             "first": 7,
             "second": 1,
-            "value": 131.9
+            "value": 155.4
           },
           {
             "first": 1,
             "second": 2,
-            "value": 87.9
+            "value": 95.5
           },
           {
             "first": 3,
             "second": 2,
-            "value": 28.9
+            "value": 22.3
           },
           {
             "first": 4,
             "second": 2,
-            "value": 54.1
+            "value": 102.4
           },
           {
             "first": 5,
             "second": 2,
-            "value": 12.0
+            "value": 13.4
           },
           {
             "first": 6,
             "second": 2,
-            "value": 1055.2
+            "value": 917.2
           },
           {
             "first": 7,
             "second": 2,
-            "value": 65.9
+            "value": 104.2
           },
           {
             "first": 1,
             "second": 3,
-            "value": 150.7
+            "value": 115.3
           },
           {
             "first": 2,
             "second": 3,
-            "value": 58.6
+            "value": 44.0
           },
           {
             "first": 4,
             "second": 3,
-            "value": 84.4
+            "value": 113.9
           },
           {
             "first": 5,
@@ -135460,132 +135460,132 @@
           {
             "first": 6,
             "second": 3,
-            "value": 162.3
+            "value": 305.7
           },
           {
             "first": 7,
             "second": 3,
-            "value": 60.3
+            "value": 89.0
           },
           {
             "first": 1,
             "second": 4,
-            "value": 111.0
+            "value": 123.9
           },
           {
             "first": 2,
             "second": 4,
-            "value": 75.3
+            "value": 87.7
           },
           {
             "first": 3,
             "second": 4,
+            "value": 44.8
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 20.8
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 1146.5
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 124.7
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 63.6
+          },
+          {
+            "first": 2,
+            "second": 5,
             "value": 38.3
           },
           {
-            "first": 5,
-            "second": 4,
-            "value": 20.4
-          },
-          {
-            "first": 6,
-            "second": 4,
-            "value": 527.6
-          },
-          {
-            "first": 7,
-            "second": 4,
-            "value": 95.9
-          },
-          {
-            "first": 1,
-            "second": 5,
-            "value": 75.3
-          },
-          {
-            "first": 2,
-            "second": 5,
-            "value": 40.5
-          },
-          {
             "first": 3,
             "second": 5,
-            "value": 3.0
+            "value": 2.3
           },
           {
             "first": 4,
             "second": 5,
-            "value": 78.1
+            "value": 85.7
           },
           {
             "first": 6,
             "second": 5,
-            "value": 234.5
+            "value": 352.7
           },
           {
             "first": 7,
             "second": 5,
-            "value": 100.5
+            "value": 81.1
           },
           {
             "first": 1,
             "second": 6,
-            "value": 527.6
+            "value": 509.5
           },
           {
             "first": 2,
             "second": 6,
-            "value": 234.5
+            "value": 333.5
           },
           {
             "first": 3,
             "second": 6,
-            "value": 43.0
+            "value": 58.2
           },
           {
             "first": 4,
             "second": 6,
-            "value": 263.8
+            "value": 426.6
           },
           {
             "first": 5,
             "second": 6,
-            "value": 37.6
+            "value": 78.0
           },
           {
             "first": 7,
             "second": 6,
-            "value": 527.6
+            "value": 470.3
           },
           {
             "first": 1,
             "second": 7,
-            "value": 91.7
+            "value": 163.7
           },
           {
             "first": 2,
             "second": 7,
-            "value": 72.7
+            "value": 123.9
           },
           {
             "first": 3,
             "second": 7,
-            "value": 51.4
+            "value": 61.9
           },
           {
             "first": 4,
             "second": 7,
-            "value": 87.9
+            "value": 162.3
           },
           {
             "first": 5,
             "second": 7,
-            "value": 21.7
+            "value": 28.3
           },
           {
             "first": 6,
             "second": 7,
-            "value": 527.6
+            "value": 1146.5
           }
         ],
         "source_title": "奈良競輪 レース詳細 | チャリロト杯 10R Ｓ級予選 | 2026年11月29日【楽天Kドリームス】"
@@ -135599,7 +135599,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:30.886549+00:00",
+        "observed_at": "2026-11-29T16:45:45.562301+00:00",
         "source_url": "https://keirin.kdreams.jp/nara/racedetail/5320261129010011/?pageType=odds",
         "rider_numbers": [
           1,
@@ -135614,212 +135614,212 @@
           {
             "first": 2,
             "second": 1,
-            "value": 110.0
+            "value": 121.4
           },
           {
             "first": 3,
             "second": 1,
-            "value": 110.0
+            "value": 179.8
           },
           {
             "first": 4,
             "second": 1,
-            "value": 1.5
+            "value": 1.7
           },
           {
             "first": 5,
             "second": 1,
-            "value": 194.7
+            "value": 232.5
           },
           {
             "first": 6,
             "second": 1,
-            "value": 105.5
+            "value": 216.6
           },
           {
             "first": 7,
             "second": 1,
-            "value": 76.7
+            "value": 126.2
           },
           {
             "first": 1,
             "second": 2,
-            "value": 55.0
+            "value": 61.7
           },
           {
             "first": 3,
             "second": 2,
-            "value": 81.6
+            "value": 82.8
           },
           {
             "first": 4,
             "second": 2,
-            "value": 31.2
+            "value": 37.2
           },
           {
             "first": 5,
             "second": 2,
-            "value": 87.3
+            "value": 244.4
           },
           {
             "first": 6,
             "second": 2,
-            "value": 422.0
+            "value": 334.4
           },
           {
             "first": 7,
             "second": 2,
-            "value": 211.0
+            "value": 235.3
           },
           {
             "first": 1,
             "second": 3,
-            "value": 81.6
+            "value": 78.1
           },
           {
             "first": 2,
             "second": 3,
-            "value": 105.5
+            "value": 127.1
           },
           {
             "first": 4,
             "second": 3,
-            "value": 51.6
+            "value": 48.1
           },
           {
             "first": 5,
             "second": 3,
-            "value": 105.5
+            "value": 188.7
           },
           {
             "first": 6,
             "second": 3,
-            "value": 68.4
-          },
-          {
-            "first": 7,
-            "second": 3,
-            "value": 230.1
-          },
-          {
-            "first": 1,
-            "second": 4,
-            "value": 3.7
-          },
-          {
-            "first": 2,
-            "second": 4,
-            "value": 105.5
-          },
-          {
-            "first": 3,
-            "second": 4,
-            "value": 126.6
-          },
-          {
-            "first": 5,
-            "second": 4,
-            "value": 63.3
-          },
-          {
-            "first": 6,
-            "second": 4,
-            "value": 316.5
-          },
-          {
-            "first": 7,
-            "second": 4,
-            "value": 74.4
-          },
-          {
-            "first": 1,
-            "second": 5,
-            "value": 93.7
-          },
-          {
-            "first": 2,
-            "second": 5,
-            "value": 168.8
-          },
-          {
-            "first": 3,
-            "second": 5,
-            "value": 194.7
-          },
-          {
-            "first": 4,
-            "second": 5,
-            "value": 58.8
-          },
-          {
-            "first": 6,
-            "second": 5,
-            "value": 316.5
-          },
-          {
-            "first": 7,
-            "second": 5,
-            "value": 316.5
-          },
-          {
-            "first": 1,
-            "second": 6,
-            "value": 63.3
-          },
-          {
-            "first": 2,
-            "second": 6,
-            "value": 316.5
-          },
-          {
-            "first": 3,
-            "second": 6,
-            "value": 84.4
-          },
-          {
-            "first": 4,
-            "second": 6,
-            "value": 120.5
-          },
-          {
-            "first": 5,
-            "second": 6,
-            "value": 211.0
-          },
-          {
-            "first": 7,
-            "second": 6,
-            "value": 422.0
-          },
-          {
-            "first": 1,
-            "second": 7,
-            "value": 36.6
-          },
-          {
-            "first": 2,
-            "second": 7,
             "value": 148.9
           },
           {
+            "first": 7,
+            "second": 3,
+            "value": 317.7
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 3.1
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 102.5
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 116.2
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 82.8
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 307.5
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 57.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 118.4
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 312.5
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 216.6
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 50.3
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 680.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 515.2
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 119.1
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 257.6
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 128.8
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 126.2
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 433.3
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 828.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 57.6
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 196.5
+          },
+          {
             "first": 3,
             "second": 7,
-            "value": 230.1
+            "value": 328.7
           },
           {
             "first": 4,
             "second": 7,
-            "value": 20.0
+            "value": 7.3
           },
           {
             "first": 5,
             "second": 7,
-            "value": 211.0
+            "value": 288.8
           },
           {
             "first": 6,
             "second": 7,
-            "value": 361.7
+            "value": 794.4
           }
         ],
         "source_title": "奈良競輪 レース詳細 | チャリロト杯 11R Ｓ級予選 | 2026年11月29日【楽天Kドリームス】"
@@ -135833,7 +135833,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:33.240796+00:00",
+        "observed_at": "2026-11-29T16:45:47.948003+00:00",
         "source_url": "https://keirin.kdreams.jp/nara/racedetail/5320261129010012/?pageType=odds",
         "rider_numbers": [
           1,
@@ -135848,212 +135848,212 @@
           {
             "first": 2,
             "second": 1,
-            "value": 38.8
+            "value": 27.2
           },
           {
             "first": 3,
             "second": 1,
-            "value": 18.8
+            "value": 21.2
           },
           {
             "first": 4,
             "second": 1,
-            "value": 10.1
+            "value": 13.1
           },
           {
             "first": 5,
             "second": 1,
-            "value": 13.9
+            "value": 17.0
           },
           {
             "first": 6,
             "second": 1,
-            "value": 162.5
+            "value": 294.4
           },
           {
             "first": 7,
             "second": 1,
-            "value": 54.6
+            "value": 75.8
           },
           {
             "first": 1,
             "second": 2,
-            "value": 22.9
+            "value": 14.3
           },
           {
             "first": 3,
             "second": 2,
-            "value": 29.1
+            "value": 27.1
           },
           {
             "first": 4,
             "second": 2,
-            "value": 57.2
+            "value": 66.9
           },
           {
             "first": 5,
             "second": 2,
-            "value": 7.2
+            "value": 6.9
           },
           {
             "first": 6,
             "second": 2,
-            "value": 137.2
+            "value": 151.1
           },
           {
             "first": 7,
             "second": 2,
-            "value": 73.5
+            "value": 121.4
           },
           {
             "first": 1,
             "second": 3,
-            "value": 23.7
+            "value": 20.1
           },
           {
             "first": 2,
             "second": 3,
-            "value": 49.4
+            "value": 31.9
           },
           {
             "first": 4,
             "second": 3,
-            "value": 63.6
+            "value": 86.6
           },
           {
             "first": 5,
             "second": 3,
-            "value": 24.0
+            "value": 40.2
           },
           {
             "first": 6,
             "second": 3,
-            "value": 193.0
+            "value": 363.3
           },
           {
             "first": 7,
             "second": 3,
-            "value": 24.2
+            "value": 33.6
           },
           {
             "first": 1,
             "second": 4,
-            "value": 7.8
+            "value": 6.7
           },
           {
             "first": 2,
             "second": 4,
-            "value": 87.0
+            "value": 60.9
           },
           {
             "first": 3,
             "second": 4,
-            "value": 59.4
+            "value": 69.8
           },
           {
             "first": 5,
             "second": 4,
-            "value": 47.8
+            "value": 63.5
           },
           {
             "first": 6,
             "second": 4,
-            "value": 280.8
+            "value": 441.6
           },
           {
             "first": 7,
             "second": 4,
-            "value": 95.0
+            "value": 169.3
           },
           {
             "first": 1,
             "second": 5,
-            "value": 15.0
+            "value": 10.9
           },
           {
             "first": 2,
             "second": 5,
-            "value": 14.0
+            "value": 9.5
           },
           {
             "first": 3,
             "second": 5,
-            "value": 23.3
+            "value": 33.1
           },
           {
             "first": 4,
             "second": 5,
-            "value": 46.1
+            "value": 63.3
           },
           {
             "first": 6,
             "second": 5,
-            "value": 147.0
+            "value": 265.0
           },
           {
             "first": 7,
             "second": 5,
-            "value": 50.6
+            "value": 105.5
           },
           {
             "first": 1,
             "second": 6,
-            "value": 67.1
+            "value": 74.7
           },
           {
             "first": 2,
             "second": 6,
-            "value": 45.7
+            "value": 18.7
           },
           {
             "first": 3,
             "second": 6,
-            "value": 106.5
+            "value": 146.7
           },
           {
             "first": 4,
             "second": 6,
-            "value": 199.2
+            "value": 274.7
           },
           {
             "first": 5,
             "second": 6,
-            "value": 83.4
+            "value": 111.2
           },
           {
             "first": 7,
             "second": 6,
-            "value": 150.6
+            "value": 294.4
           },
           {
             "first": 1,
             "second": 7,
-            "value": 36.9
+            "value": 50.9
           },
           {
             "first": 2,
             "second": 7,
-            "value": 72.6
+            "value": 108.2
           },
           {
             "first": 3,
             "second": 7,
-            "value": 13.6
+            "value": 14.9
           },
           {
             "first": 4,
             "second": 7,
-            "value": 93.6
+            "value": 138.6
           },
           {
             "first": 5,
             "second": 7,
-            "value": 45.4
+            "value": 70.3
           },
           {
             "first": 6,
             "second": 7,
-            "value": 325.1
+            "value": 446.0
           }
         ],
         "source_title": "奈良競輪 レース詳細 | チャリロト杯 12R Ｓ級初特選 | 2026年11月29日【楽天Kドリームス】"
@@ -136067,7 +136067,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:36.158020+00:00",
+        "observed_at": "2026-11-29T16:45:50.423859+00:00",
         "source_url": "https://keirin.kdreams.jp/tamano/racedetail/6120261129010006/?pageType=odds",
         "rider_numbers": [
           1,
@@ -136301,7 +136301,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:38.544731+00:00",
+        "observed_at": "2026-11-29T16:45:52.891183+00:00",
         "source_url": "https://keirin.kdreams.jp/tamano/racedetail/6120261129010007/?pageType=odds",
         "rider_numbers": [
           1,
@@ -136535,7 +136535,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:40.896938+00:00",
+        "observed_at": "2026-11-29T16:45:55.395498+00:00",
         "source_url": "https://keirin.kdreams.jp/tamano/racedetail/6120261129010008/?pageType=odds",
         "rider_numbers": [
           1,
@@ -136769,7 +136769,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:43.265836+00:00",
+        "observed_at": "2026-11-29T16:45:57.977845+00:00",
         "source_url": "https://keirin.kdreams.jp/tamano/racedetail/6120261129010009/?pageType=odds",
         "rider_numbers": [
           1,
@@ -137003,7 +137003,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:45.623050+00:00",
+        "observed_at": "2026-11-29T16:46:00.441369+00:00",
         "source_url": "https://keirin.kdreams.jp/tamano/racedetail/6120261129010010/?pageType=odds",
         "rider_numbers": [
           1,
@@ -137237,7 +137237,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:47.989705+00:00",
+        "observed_at": "2026-11-29T16:46:02.954574+00:00",
         "source_url": "https://keirin.kdreams.jp/tamano/racedetail/6120261129010011/?pageType=odds",
         "rider_numbers": [
           1,
@@ -137471,7 +137471,7 @@
         "bet_type": "exacta",
         "status": "snapshot",
         "parser_version": 2,
-        "observed_at": "2026-11-29T08:00:50.371374+00:00",
+        "observed_at": "2026-11-29T16:46:05.429997+00:00",
         "source_url": "https://keirin.kdreams.jp/tamano/racedetail/6120261129010012/?pageType=odds",
         "rider_numbers": [
           1,
