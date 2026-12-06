@@ -1,0 +1,161 @@
+{
+  "checked_at": "2026-12-06T17:30:00.507866+00:00",
+  "results": [
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040001/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040002/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040003/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040004/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040005/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040006/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040007/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040008/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040009/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040010/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040011/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/beppu/racedetail/8620261203040012/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/seibuen/racedetail/2620261204030005/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/seibuen/racedetail/2620261204030006/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/seibuen/racedetail/2620261204030007/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/seibuen/racedetail/2620261204030008/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/seibuen/racedetail/2620261204030009/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/seibuen/racedetail/2620261204030010/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/seibuen/racedetail/2620261204030012/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/wakayama/racedetail/5520261205020006/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/wakayama/racedetail/5520261205020007/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/wakayama/racedetail/5520261205020008/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/wakayama/racedetail/5520261205020009/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/wakayama/racedetail/5520261205020010/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/wakayama/racedetail/5520261205020011/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/wakayama/racedetail/5520261205020012/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    }
+  ]
+}
