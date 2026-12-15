@@ -1,0 +1,4858 @@
+{
+  "checked_at": "2026-12-15T19:52:48.362012+00:00",
+  "results": [
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010006/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/kurume/racedetail/8320261216010006/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:52:49.026894+00:00",
+        "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010006/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 1.0
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "久留米競輪 レース詳細 | 楽天Ｋドリームス杯×ＨＰＣＪＣ 6R Ｓ級予選 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010007/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/kurume/racedetail/8320261216010007/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:52:51.390571+00:00",
+        "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010007/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 2.2
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 2.2
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 2.2
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "久留米競輪 レース詳細 | 楽天Ｋドリームス杯×ＨＰＣＪＣ 7R Ｓ級予選 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010008/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/kurume/racedetail/8320261216010008/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:52:53.891076+00:00",
+        "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010008/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 3.0
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 3.0
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 3.0
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 3.0
+          }
+        ],
+        "source_title": "久留米競輪 レース詳細 | 楽天Ｋドリームス杯×ＨＰＣＪＣ 8R Ｓ級予選 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010009/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/kurume/racedetail/8320261216010009/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:52:56.261061+00:00",
+        "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010009/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 1.0
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "久留米競輪 レース詳細 | 楽天Ｋドリームス杯×ＨＰＣＪＣ 9R Ｓ級予選 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010010/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/kurume/racedetail/8320261216010010/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:52:58.626693+00:00",
+        "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010010/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 3.7
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 3.7
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 3.7
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 1.8
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "久留米競輪 レース詳細 | 楽天Ｋドリームス杯×ＨＰＣＪＣ 10R Ｓ級予選 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010011/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/kurume/racedetail/8320261216010011/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:01.166209+00:00",
+        "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010011/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 1.5
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 3.0
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 3.0
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "久留米競輪 レース詳細 | 楽天Ｋドリームス杯×ＨＰＣＪＣ 11R Ｓ級予選 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010012/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/kurume/racedetail/8320261216010012/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:03.521487+00:00",
+        "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216010012/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 1.0
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "久留米競輪 レース詳細 | 楽天Ｋドリームス杯×ＨＰＣＪＣ 12R Ｓ級初特選 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020006/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/matsusaka/racedetail/4720261215020006/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:06.076525+00:00",
+        "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020006/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 1.0
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "松阪競輪 レース詳細 | ＷＪＣ×ＨＰＣＪＣ霜ふりＷＴ杯 6R Ｓ級一般 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020007/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/matsusaka/racedetail/4720261215020007/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:08.498310+00:00",
+        "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020007/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "松阪競輪 レース詳細 | ＷＪＣ×ＨＰＣＪＣ霜ふりＷＴ杯 7R Ｓ級一般 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020008/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/matsusaka/racedetail/4720261215020008/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:10.854698+00:00",
+        "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020008/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 1.0
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "松阪競輪 レース詳細 | ＷＪＣ×ＨＰＣＪＣ霜ふりＷＴ杯 8R Ｓ級選抜 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020009/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/matsusaka/racedetail/4720261215020009/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:13.261373+00:00",
+        "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020009/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "松阪競輪 レース詳細 | ＷＪＣ×ＨＰＣＪＣ霜ふりＷＴ杯 9R Ｓ級選抜 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020010/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/matsusaka/racedetail/4720261215020010/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:15.662556+00:00",
+        "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020010/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 13.5
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 13.5
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 6.7
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 13.5
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 4.5
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 3.3
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 13.5
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 4.5
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 13.5
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 13.5
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "松阪競輪 レース詳細 | ＷＪＣ×ＨＰＣＪＣ霜ふりＷＴ杯 10R Ｓ級準決勝 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020011/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/matsusaka/racedetail/4720261215020011/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:18.045325+00:00",
+        "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020011/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 3.7
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 3.7
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 11.2
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 11.2
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 5.6
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 3.7
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 11.2
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 11.2
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "松阪競輪 レース詳細 | ＷＪＣ×ＨＰＣＪＣ霜ふりＷＴ杯 11R Ｓ級準決勝 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020012/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/matsusaka/racedetail/4720261215020012/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:20.432499+00:00",
+        "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215020012/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 57.0
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 57.0
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 57.0
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 57.0
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 19.0
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 57.0
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 57.0
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 57.0
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 57.0
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 1.0
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 57.0
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "松阪競輪 レース詳細 | ＷＪＣ×ＨＰＣＪＣ霜ふりＷＴ杯 12R Ｓ級準決勝 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030005/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/odawara/racedetail/3620261214030005/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:22.781170+00:00",
+        "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030005/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 4.5
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 1.0
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "小田原競輪 レース詳細 | Ｊ：ＣＯＭカップ争奪戦 5R Ｓ級一般 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030006/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/odawara/racedetail/3620261214030006/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:25.165348+00:00",
+        "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030006/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 13.6
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 13.6
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 6.8
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 6.8
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 34.1
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 17.0
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 6.8
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 6.8
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 6.2
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 6.8
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 68.2
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 34.1
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 13.6
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 11.3
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "小田原競輪 レース詳細 | Ｊ：ＣＯＭカップ争奪戦 6R Ｓ級一般 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030007/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/odawara/racedetail/3620261214030007/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:27.891178+00:00",
+        "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030007/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 1.0
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "小田原競輪 レース詳細 | Ｊ：ＣＯＭカップ争奪戦 7R Ｓ級一般 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030008/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/odawara/racedetail/3620261214030008/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:30.265643+00:00",
+        "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030008/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 1.0
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "小田原競輪 レース詳細 | Ｊ：ＣＯＭカップ争奪戦 8R Ｓ級特選 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030009/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/odawara/racedetail/3620261214030009/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:32.786938+00:00",
+        "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030009/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 6.6
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 6.6
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 10.3
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 4.0
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 93.0
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 18.6
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 18.6
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 4.2
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 93.0
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 6.2
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 18.6
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9.3
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "小田原競輪 レース詳細 | Ｊ：ＣＯＭカップ争奪戦 9R Ｓ級特選 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030010/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/odawara/racedetail/3620261214030010/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:35.158131+00:00",
+        "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030010/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 1.0
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 4.5
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "小田原競輪 レース詳細 | Ｊ：ＣＯＭカップ争奪戦 10R Ｓ級特選 | 2026年12月16日【楽天Kドリームス】"
+      }
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030012/",
+      "ok": true,
+      "snapshot": {
+        "race_key": "/odawara/racedetail/3620261214030012/",
+        "bet_type": "exacta",
+        "status": "snapshot",
+        "parser_version": 2,
+        "observed_at": "2026-12-15T19:53:37.576060+00:00",
+        "source_url": "https://keirin.kdreams.jp/odawara/racedetail/3620261214030012/?pageType=odds",
+        "rider_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "odds": [
+          {
+            "first": 2,
+            "second": 1,
+            "value": 216.7
+          },
+          {
+            "first": 3,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 1,
+            "value": 216.7
+          },
+          {
+            "first": 5,
+            "second": 1,
+            "value": 9.8
+          },
+          {
+            "first": 6,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 1,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "value": 216.7
+          },
+          {
+            "first": 3,
+            "second": 2,
+            "value": 216.7
+          },
+          {
+            "first": 4,
+            "second": 2,
+            "value": 216.7
+          },
+          {
+            "first": 5,
+            "second": 2,
+            "value": 9.4
+          },
+          {
+            "first": 6,
+            "second": 2,
+            "value": 216.7
+          },
+          {
+            "first": 7,
+            "second": 2,
+            "value": 19.7
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "value": 18.0
+          },
+          {
+            "first": 4,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 3,
+            "value": 43.3
+          },
+          {
+            "first": 6,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 3,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "value": 216.7
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "value": 108.3
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 4,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "value": 216.7
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "value": 7.4
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 6,
+            "second": 5,
+            "value": 9999.9
+          },
+          {
+            "first": 7,
+            "second": 5,
+            "value": 16.6
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "value": 54.1
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "value": 216.7
+          },
+          {
+            "first": 7,
+            "second": 6,
+            "value": 9999.9
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "value": 7.7
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "value": 9999.9
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "value": 1.6
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "value": 9999.9
+          }
+        ],
+        "source_title": "小田原競輪 レース詳細 | Ｊ：ＣＯＭカップ争奪戦 12R Ｓ級決勝 | 2026年12月16日【楽天Kドリームス】"
+      }
+    }
+  ]
+}
