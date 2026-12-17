@@ -1,0 +1,89 @@
+{
+  "checked_at": "2026-12-17T13:51:28.627491+00:00",
+  "results": [
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216020006/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216020007/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216020008/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216020009/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216020010/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216020011/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/kurume/racedetail/8320261216020012/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215030005/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215030006/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215030007/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215030008/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215030009/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215030010/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    },
+    {
+      "source_url": "https://keirin.kdreams.jp/matsusaka/racedetail/4720261215030012/",
+      "ok": false,
+      "error_type": "ValueError",
+      "error": "Exacta section absent or ambiguous"
+    }
+  ]
+}
